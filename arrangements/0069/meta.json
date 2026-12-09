@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-09",
+  "flowers": {
+    "Baby's breath": [
+      "white"
+    ],
+    "Eucalyptus": [
+      "green",
+      "sage"
+    ],
+    "Mums": [
+      "blush",
+      "peach"
+    ],
+    "Roses": [
+      "white"
+    ],
+    "Stock": [
+      "white"
+    ],
+    "Veronica": [
+      "white"
+    ]
+  },
+  "mechanic": "foam"
+}

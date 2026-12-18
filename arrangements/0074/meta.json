@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-18",
+  "flowers": {
+    "Dianthus": [
+      "peach",
+      "yellow"
+    ],
+    "Eucalyptus": [
+      "sage"
+    ],
+    "Juniper": [
+      "sage"
+    ],
+    "Mums": [
+      "yellow"
+    ],
+    "Pittosporum": [
+      "sage",
+      "white"
+    ],
+    "Roses": [
+      "orange",
+      "yellow"
+    ],
+    "Stock": [
+      "white"
+    ]
+  },
+  "mechanic": "foam"
+}
